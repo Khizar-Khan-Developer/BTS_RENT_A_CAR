@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BTS Transport services</title>
+
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TZWBVTJBL2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-TZWBVTJBL2');
+</script>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<link rel="icon" type="image/png" href="images/logo.png">
+</head>
+
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+<div class="loader-logo">BTS Protocol Mobility</div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+
+<div class="logo" onclick="goHome()">
+<img src="images/logo.png">
+<span>BTS Transport Services</span>
+</div>
+
+<ul class="nav-links" id="navLinks">
+
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#bullet">Vehicles</a></li>
+<li><a href="#booking">Booking</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+</nav>
+
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+<div class="hero-slider">
+<img class="slide active" src="images/banner1.png">
+<img class="slide" src="images/banner2.jpg">
+<img class="slide" src="images/banner3.jpg">
+<img class="slide" src="images/banner4.jpg">
+<img class="slide" src="images/banner5.jpg">
+<img class="slide" src="images/banner6.png">
+<img class="slide" src="images/banner7.png">
+</div>
+
+<div class="hero-content">
+
+<h1>
+Premium Bulletproof Mobility Services <br>
+All Over Karachi
+</h1>
+
+<p>We have Bulletproof Revo • Prado • Land Cruiser • V8 etc </p>
+
+<button onclick="scrollToSection('booking')">Book Now</button>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+
+<h2><span>About BTS Transport Services</span></h2>
+
+<p>
+BTS Transport Services is a premium car rental company established in 2015, providing luxury vehicles, VIP protocol services, and professional drivers in Karachi. We are committed to delivering safe, reliable, and high-quality transportation for corporate clients, events, and high-profile individuals.
+
+</p>
+
+</section>
+
+
+
+<!-- VEHICLES -->
+<section id="bullet">
+
+<h2>BTS Premium Vehicles</h2>
+
+<div class="grid">
+
+<!-- CAR -->
+<div class="card" data-car="Toyota Hilux Revo">
+<img src="images/vehicles/toyota hilux revo.png">
+<h3>Toyota Hilux Revo</h3>
+
+<p>
+Toyota Hilux Revo is widely used for protocol escorts, security duty, and corporate field operations. Its strong build, powerful engine, and aggressive look make it ideal for convoy support vehicles alongside Prado or Land Cruiser. Many security teams and government departments also use Revo for official duty and patrol purposes.
+</p>
+
+<button class="book-btn">Book Now</button>
+</div>
+
+<div class="card" data-car="Toyota Land Cruiser V8">
+<img src="images/vehicles/toyota land cruiser V8 ZX.png">
+<h3>Toyota Land Cruiser V8</h3>
+
+<p>
+The Toyota Land Cruiser V8 is considered the ultimate luxury SUV for VIP protocol and high-profile transportation. It is commonly used for government movements, corporate executives, and wedding convoys where a powerful and prestigious presence is required. Its spacious interior, strong road presence, and reliability make it a flagship vehicle for any premium transport fleet.
+</p>
+
+<button class="book-btn">Book Now</button>
+</div>
+
+<div class="card" data-car="Toyota Fortuner">
+<img src="images/vehicles/Sleek Toyota Fortuner.png">
+<h3>Toyota Fortuner</h3>
+
+<p>
+Toyota Fortuner is a popular SUV for executive travel, airport transfers, and corporate rental services. It provides a modern design, comfortable seating, and a premium driving experience for clients who want luxury transport without the higher cost of a Land Cruiser. Fortuner is commonly used for business visitors, weddings, and family events.
+</p>
+
+<button class="book-btn">Book Now</button>
+</div>
+
+<div class="card" data-car="Toyota Prado">
+<img src="images/vehicles/prado.png">
+<h3>Toyota Land Cruiser Prado</h3>
+
+<p>
+The Toyota Land Cruiser Prado is one of the most demanded SUVs in the luxury rental and protocol market in Karachi. It offers a perfect balance of elegance, comfort, and performance, making it ideal for executive travel, wedding entries, and family transport. Clients prefer Prado because it delivers a premium experience while maintaining a strong VIP convoy appearance.
+</p>
+
+<button class="book-btn">Book Now</button>
+</div>
+
+<div class="card" data-car="Range Rover">
+<img src="images/vehicles/Red Rang Rover.png">
+<h3>Range Rover L320</h3>
+
+<p>
+Range Rover Vogue represents one of the highest levels of luxury in the SUV segment. It is commonly used for elite weddings, celebrity transport, and high-profile VIP clients. The vehicle offers unmatched luxury, comfort, and a prestigious brand image.
+</p>
+
+<button class="book-btn">Book Now</button>
+</div>
+
+<div class="card" data-car="Hummer">
+<img src="images/vehicles/hummer.jpg">
+<h3>Hummer</h3>
+
+<p>
+Hummer vehicles are known for their bold design and powerful presence on the road. They are often used for weddings, celebrity events, and luxury convoy movements. The unique look of a Hummer attracts attention and creates a memorable entry.
+
+</p>
+
+<button class="book-btn">Book Now</button>
+</div>
+
+<div class="card" data-car="Toyota Corolla">
+<img src="images/vehicles/Black Toyota Corolla Altis.png">
+<h3>Toyota Corolla Altis</h3>
+
+<p>
+Toyota Corolla Altis is the most reliable and widely used sedan for corporate transport, daily office duty, and airport pick-and-drop services. It is preferred by companies for long-term rental contracts due to its comfort, fuel efficiency, and professional appearance. Almost every professional rental fleet in Karachi keeps multiple Corolla units.
+</p>
+
+<button class="book-btn">Book Now</button>
+</div>
+
+<div class="card" data-car="Honda Civic">
+<img src="images/vehicles/Silver Honda Civic.png">
+<h3>Honda Civic</h3>
+
+<p>
+Honda Civic is commonly used for executive travel, corporate meetings, and luxury sedan rentals. It provides a sporty yet professional look and is ideal for clients who prefer a stylish car for city travel. Civic is also popular for business guests and management-level transportation.
+</p>
+
+<button class="book-btn">Book Now</button>
+</div>
+
+
+<div class="card" data-car="BMW 7 Series">
+<img src="images/vehicles/BMW 7 Series.png">
+<h3>BMW 7 Series</h3>
+
+<p>
+The BMW 7 Series provides a perfect balance of luxury, performance, and modern technology. It is ideal for executive transport, corporate meetings, and VIP airport transfers. Clients who appreciate a sporty yet elegant luxury sedan often choose the BMW 7 Series.
+</p>
+
+<button class="book-btn">Book Now</button>
+</div>
+
+
+
+
+<div class="card" data-car="Audi A8">
+<img src="images/vehicles/Audi A8.png">
+<h3>Audi A8</h3>
+
+<p>
+Audi luxury sedans are commonly used for business travel and premium corporate transport. They provide advanced technology, modern design, and a smooth driving experience. Audi vehicles are often preferred by younger executives and international clients.
+
+</p>
+
+<button class="book-btn">Book Now</button>
+</div>
+
+<div class="card" data-car="limousine">
+<img src="images/vehicles/limousine.png">
+<h3>limousine</h3>
+
+<p>
+Stretch Limousines are the ultimate vehicles for luxury weddings, celebrity events, and special celebrations. They offer an exclusive and glamorous travel experience with spacious interiors and premium amenities. Limousines are often chosen for grand wedding entries and VIP occasions.
+
+</p>
+
+<button class="book-btn">Book Now</button>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ABOUT
+<section id="about">
+
+<h2><span>About BTS Transport Services</span></h2>
+
+<p>
+BTS Transport Services is a premium car rental company in Karachi,
+providing VIP protocol vehicles, luxury cars, and professional drivers.
+We specialize in secure, reliable, and comfortable transportation for
+corporate clients, weddings, and high-profile individuals.
+</p>
+
+</section> -->
+
+
+<!-- BOOKING -->
+<section class="booking-section" id="booking">
+
+<h2>Book Your Car</h2>
+
+<form id="bookingForm">
+
+<div class="form-box">
+
+<div class="form-grid">
+
+<div class="form-group">
+<label>Full Name</label>
+<input type="text" id="name" required>
+</div>
+
+<div class="form-group">
+<label>Phone Number</label>
+<input type="text" id="phone" required>
+</div>
+
+<div class="form-group">
+<label>Select Car</label>
+<select id="carSelect" required>
+<option value="">Select Car</option>
+<option>Toyota Hilux Revo </option>
+<option>Toyota Land Cruiser V8</option>
+<option>Toyota Fortuner</option>
+<option>Toyota Land Cruiser Prado</option>
+<option>Range Rover L320</option>
+<option>Hummer</option>
+<option>Toyota Corolla Altis</option>
+<option>Honda Civic</option>
+<option>BMW 7 Series</option>
+<option>Audi A8</option>
+<option>limousine</option>
+
+</select>
+</div>
+
+<div class="form-group">
+<label>Car Quantity</label>
+    <input type="text" id="quantity" required>
+</div>
+
+<div class="form-group">
+<label>Pickup Location</label>
+<input type="text" id="pickupLocation">
+</div>
+
+<div class="form-group">
+<label>Drop Location</label>
+<input type="text" id="dropLocation">
+</div>
+
+<div class="form-group">
+<label>Date</label>
+<input type="date" id="pickupDate">
+</div>
+
+<div class="form-group">
+<label>Duration (Hours)</label>
+<input type="number" id="hours">
+</div>
+
+</div>
+
+<textarea id="message" placeholder="Add your Additional message"></textarea>
+
+<button type="submit" class="confirm-btn">
+CONFIRM BOOKING
+</button>
+
+</div>
+
+</form>
+
+</section>
+
+
+<!-- CONTACT -->
+<section id="Our Location">
+
+<h2>Our Location</h2>
+
+<div class="contact-container">
+
+<div class="map">
+<iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d819.223202122203!2d67.15666526955395!3d24.826786215783866!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjTCsDQ5JzM2LjQiTiA2N8KwMDknMjYuMyJF!5e1!3m2!1sen!2s!4v1774005631447!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+<section id="contact">
+
+    <h2>Contact Us</h2>
+
+
+</section>
+<footer class="footer">
+
+<div class="footer-container">
+
+<div class="footer-box">
+<h2>BTS Rent a Car</h2>
+<p>
+Premium car rental service in all over Pakistan providing
+VIP protocol vehicles, bulletproof cars and professional drivers.
+</p>
+</div>
+
+<div class="footer-box">
+<h3>Quick Links</h3>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#bullet">vehicles</a></li>
+<li><a href="#booking">Booking</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</div>
+
+<div class="footer-box">
+<h3>Contact</h3>
+<p>Phone: 03323424403</p>
+<p>Email: btsrentacar1@gmail.com</p>
+<p>Korangi 04, Karachi, Pakistan</p>
+</div>
+
+<div class="footer-box">
+<h3>Follow Us</h3>
+
+<div class="social-icons">
+
+<!-- <a href="https://www.facebook.com/profile.php?id=100070786999985" target="_blank">
+<i class="fab fa-facebook-f"></i>
+</a> -->
+
+<a href="https://www.instagram.com/btsrentacar.karachi?igsh=YjBoaTl1aXJkam9r/BTS Transport Services" target="_blank">
+<i class="fab fa-instagram"></i>
+</a>
+
+<a href="https://www.tiktok.com/@btsrentacar.karachi?_r=1&_t=ZS-94oU2BBd2lI/@BTS Transport Services" target="_blank">
+<i class="fab fa-tiktok"></i>
+</a>
+
+<!-- <a href="https://youtube.com/@yourchannel" target="_blank">
+<i class="fab fa-youtube"></i>
+</a> -->
+
+<a href="https://wa.me/923323424403" target="_blank">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- <div class="footer-bottom">
+<p>© 2026 BTS Rent A Car | All Rights Reserved</p>
+</div> -->
+
+</footer>
+
+
+<script src="js/script.js"></script>
+
+<a href="https://wa.me/923323424403" class="whatsapp-float" target="_blank">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+</body>
+</html>
